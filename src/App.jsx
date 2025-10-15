@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Calculator, MapPin, Sun, Moon, Info, Download, Compass, Eye, FileText } from 'lucide-react';
+import { Calculator, MapPin, Sun, Info, Download, Compass, Eye, FileText } from 'lucide-react';
 
 const YantraCalculator = () => {
   const [step, setStep] = useState(1);
@@ -10,7 +10,6 @@ const YantraCalculator = () => {
   const [baseHeight, setBaseHeight] = useState(15);
   const [unit, setUnit] = useState('meters');
   const [results, setResults] = useState(null);
-  const [showPreview, setShowPreview] = useState(false);
 
   const locations = {
     'Ujjain': { lat: 23.1765, lon: 75.7885, region: 'Central India' },
